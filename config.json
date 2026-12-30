@@ -1,0 +1,145 @@
+{
+  "terminal_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+  "magic": 20260331,
+  "symbols": {
+    "XAUUSDm": {
+      "market": "VOLATILE",
+      "group": "GOLD",
+      "sign": 1
+    },
+    "BTCUSDm": {
+      "market": "VOLATILE",
+      "group": "CRYPTO",
+      "sign": 1
+    },
+    "USTECm": {
+      "market": "VOLATILE",
+      "group": "INDEX",
+      "sign": 1
+    },
+    "USOILm": {
+      "market": "VOLATILE",
+      "group": "OIL",
+      "sign": 1
+    },
+    "UKOILm": {
+      "market": "VOLATILE",
+      "group": "OIL",
+      "sign": 1
+    },
+    "EURUSDm": {
+      "market": "FOREX",
+      "group": "USD",
+      "sign": -1
+    },
+    "GBPUSDm": {
+      "market": "FOREX",
+      "group": "USD",
+      "sign": -1
+    },
+    "USDJPYm": {
+      "market": "FOREX",
+      "group": "USD",
+      "sign": 1
+    }
+  },
+  "risk": {
+    "risk_per_trade_pct": 0.5,
+    "daily_loss_pct": 3.0,
+    "weekly_loss_pct": 6.0,
+    "max_consecutive_losses": 3,
+    "cooldown_hours": 12,
+    "max_open_trades": 5,
+    "max_spread_atr": 0.3,
+    "slippage_atr": 0.02,
+    "small_account_max_pct": 6.0,
+    "max_total_open_risk_pct": 8.0
+  },
+  "presets": {
+    "trend_core": {
+      "mode": "trend",
+      "symbols": [
+        "XAUUSDm",
+        "BTCUSDm",
+        "USTECm"
+      ],
+      "timeframes": {
+        "base": "H4",
+        "htf1": "D1",
+        "htf2": "D1",
+        "micro": "H1"
+      },
+      "range_period": "week",
+      "lookback": 55,
+      "trail_atr": 5
+    },
+    "gold_m15": {
+      "mode": "trend",
+      "magic_offset": 1,
+      "symbols": [
+        "XAUUSDm"
+      ],
+      "timeframes": {
+        "base": "M15",
+        "htf1": "D1",
+        "htf2": "D1",
+        "micro": "M15"
+      },
+      "range_period": "day",
+      "lookback": 48,
+      "trail_atr": 4,
+      "ema_filter": true,
+      "paper_only": true
+    },
+    "swing_medium": {
+      "timeframes": {
+        "base": "H1",
+        "htf1": "H4",
+        "htf2": "D1",
+        "micro": "M15"
+      },
+      "range_period": "week"
+    },
+    "intraday_m15": {
+      "timeframes": {
+        "base": "M15",
+        "htf1": "H1",
+        "htf2": "H4",
+        "micro": "M5"
+      },
+      "range_period": "day"
+    },
+    "profile_strict": {
+      "timeframes": {
+        "base": "H1",
+        "htf1": "H4",
+        "htf2": "D1",
+        "micro": "M15"
+      },
+      "range_period": "week",
+      "min_confidence": 70,
+      "min_score_add": 3
+    },
+    "no_filters": {
+      "timeframes": {
+        "base": "H1",
+        "htf1": "H4",
+        "htf2": "D1",
+        "micro": "M15"
+      },
+      "range_period": "week",
+      "no_filters": true
+    }
+  },
+  "paper_balance": 1000,
+  "active_presets": [
+    "trend_core",
+    "gold_m15"
+  ],
+  "test_trade": {
+    "symbol": "BTCUSDm",
+    "stop_atr_h1": 2.0,
+    "max_risk_pct": 2.0,
+    "magic_offset": 99
+  }
+}
